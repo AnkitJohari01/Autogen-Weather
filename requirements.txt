@@ -1,0 +1,5 @@
+python-dotenv
+streamlit
+requests
+autogen-agentchat
+autogen-ext[openai]
